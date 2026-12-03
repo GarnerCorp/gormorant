@@ -43,6 +43,8 @@ tsv
 Typeclass
 typelevel
 uncons
+useblacksmith
+vcpu
 workflows
 writelabelled
 yyy
