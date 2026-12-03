@@ -26,6 +26,7 @@ labelledwrite
 Metaspace
 munit
 nel
+oxfmt
 readlabelled
 sbt
 scalacheck
